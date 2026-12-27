@@ -1,10 +1,10 @@
 # Hi, I'm Ramkrishna! 👋
 
-### Aspiring Software Developer | BCA Student
+### ### Aspiring Software Developer | BCA Student
 
-I'm a BCA undergraduate at Veer Bahadur Singh Purvanchal University (VBSPU), passionate about programming, web development, and problem-solving.
+I'm Ramkrishna, currently pursuing a Bachelor of Computer Applications (BCA) from Veer Bahadur Singh Purvanchal University (VBSPU), Uttar Pradesh.
 
-I enjoy learning new technologies and building practical projects while continuously improving my development skills.
+I'm passionate about programming, web development, and problem-solving. I enjoy learning new technologies and building practical projects.
 
 ### 💻 Tech Stack
 
