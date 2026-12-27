@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Ramkrishna! 👋
 
-<!--
-**Ramagrahari/Ramagrahari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | BCA Student
 
-Here are some ideas to get you started:
+I'm a BCA undergraduate at Veer Bahadur Singh Purvanchal University (VBSPU), passionate about programming, web development, and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies and building practical projects while continuously improving my development skills.
+
+### 💻 Tech Stack
+
+- C / C++
+- JavaScript
+- HTML5 / CSS3
+- Data Structures & Algorithms
+- Git & GitHub
+
+### 🔐 Areas of Interest
+
+- Software Development
+- Web Development
+- Cybersecurity
+
+### 🎯 Current Goals
+
+- Strengthening programming fundamentals
+- Building real-world projects
+- Improving problem-solving skills
+- Exploring cybersecurity
+
+### 🤝 Let's Connect
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/ram-krishna-a5242a3b5)
+- GitHub: [@Ramagrahari](https://github.com/Ramagrahari)
+
+**BUILD • LEARN • INNOVATE**
